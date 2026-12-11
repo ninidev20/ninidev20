@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://discord.gg/rSGZqsykDk"><img src="https://img.shields.io/badge/Crea_con_nosotros-Discord-7020F6?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://ninidev20.dev"><img src="https://img.shields.io/badge/ninidev20.dev-en_obra-D865FB?style=for-the-badge&logo=svelte&logoColor=white" alt="ninidev20.dev"></a>
+  <a href="https://ninidev20.dev"><img src="https://img.shields.io/badge/ninidev20.dev-en_vivo-D865FB?style=for-the-badge&logo=svelte&logoColor=white" alt="ninidev20.dev"></a>
 </p>
 
 ## 💜 Por qué existe esto
@@ -24,11 +24,24 @@ Creo que el software del futuro será abierto: el código es de todos y solo se 
 - 📚 **Aprendemos creando**, sin depender de certificados.
 - 🎮 **Y nos divertimos**: retos, directos, noticias y algún chiste malo de programadores.
 
+## 🧭 Cómo construimos
+
+Todo lo que hago en NiniDev20 sigue las mismas reglas:
+
+- 🌐 **Corre en tu navegador**: nada que instalar.
+- 🔓 **Sin registro**: entras y ya lo estás usando.
+- 🤝 **Peer to peer**: para crear con otros te basta compartir un link.
+- 💾 **Tus archivos son tuyos**: guardas en tu PC lo que estás haciendo.
+- 📜 **Código abierto de verdad**: las apps van con AGPL-3.0-or-later y los paquetes npm con MPL-2.0.
+
 ## 🚧 En qué estoy trabajando
 
 | Proyecto | Qué es | Estado |
 |---|---|---|
-| [ninidev20.dev](https://github.com/ninidev20/ninidev20.dev) | La casa de NiniDev20: una web que se cuenta con el scroll, con Nini despertando | 🔨 En obra |
+| [ninidev20.dev](https://github.com/ninidev20/ninidev20.dev) | La casa de NiniDev20: una web que se cuenta con el scroll, con Nini despertando | 🟢 [En vivo](https://ninidev20.dev): las primeras cinco escenas ya se ven; sigo con el resto |
+| [ESSIA](https://essia.ninidev20.dev) | Una familia de herramientas creativas open source que nace en esta comunidad | 🟢 [Web en vivo](https://essia.ninidev20.dev) |
+| [ESSIA Eidos](https://github.com/ninidev20/essia-eidos) | La primera herramienta de ESSIA: diseñas tu página de forma visual, sin saber programar, y te llevas el código | 🔨 En desarrollo: el código ya está abierto, la versión en línea viene en camino |
+| [Myria](https://github.com/ninidev20/myria) | Una plataforma abierta para crear, compartir y jugar mundos infinitos en el navegador | 🔬 Investigando y diseñando: todavía no se puede jugar |
 
 ## 🧰 Con qué construyo
 
