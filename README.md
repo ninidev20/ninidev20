@@ -64,7 +64,7 @@ Todo lo que hago en NiniDev20 sigue las mismas reglas:
   <a href="https://tiktok.com/@ninidev20"><img src="https://img.shields.io/badge/TikTok-050110?style=flat-square&logo=tiktok&logoColor=D865FB" alt="TikTok"></a>
   <a href="https://x.com/ninidev20"><img src="https://img.shields.io/badge/X-050110?style=flat-square&logo=x&logoColor=D865FB" alt="X"></a>
   <a href="https://reddit.com/user/NiniDev20"><img src="https://img.shields.io/badge/Reddit-050110?style=flat-square&logo=reddit&logoColor=D865FB" alt="Reddit"></a>
-  <a href="https://linkedin.com/in/ricardo-sanjur-345014455"><img src="https://img.shields.io/badge/LinkedIn-050110?style=flat-square&logo=linkedin&logoColor=D865FB" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/ninidev20/"><img src="https://img.shields.io/badge/LinkedIn-050110?style=flat-square&logo=linkedin&logoColor=D865FB" alt="LinkedIn"></a>
 </p>
 
 ---
