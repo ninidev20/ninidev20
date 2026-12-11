@@ -14,6 +14,12 @@
   <a href="https://ninidev20.dev"><img src="https://img.shields.io/badge/ninidev20.dev-en_vivo-D865FB?style=for-the-badge&logo=svelte&logoColor=white" alt="ninidev20.dev"></a>
 </p>
 
+<p align="center">
+  <a href="https://essia.ninidev20.dev"><img src="https://img.shields.io/badge/ESSIA-en_vivo-D865FB?style=flat-square" alt="ESSIA en vivo"></a>
+  <a href="https://eidos.essia.ninidev20.dev"><img src="https://img.shields.io/badge/ESSIA_Eidos-pru%C3%A9balo-D865FB?style=flat-square" alt="ESSIA Eidos: pruébalo"></a>
+  <a href="https://myria.ninidev20.dev"><img src="https://img.shields.io/badge/Myria-en_vivo-D865FB?style=flat-square" alt="Myria en vivo"></a>
+</p>
+
 ## 💜 Por qué existe esto
 
 Quería un lugar donde hablar a fondo de IA, agentes, librerías, JavaScript, TypeScript y Rust con gente a la que le apasione tanto como a mí. Así nació NiniDev20.
@@ -38,10 +44,10 @@ Todo lo que hago en NiniDev20 sigue las mismas reglas:
 
 | Proyecto | Qué es | Estado |
 |---|---|---|
-| [ninidev20.dev](https://github.com/ninidev20/ninidev20.dev) | La casa de NiniDev20: una web que se cuenta con el scroll, con Nini despertando | 🟢 [En vivo](https://ninidev20.dev): las primeras cinco escenas ya se ven; sigo con el resto |
+| [ninidev20.dev](https://github.com/ninidev20/ninidev20.dev) | La casa de NiniDev20: una web que se cuenta con el scroll, con Nini despertando | 🟢 [En vivo](https://ninidev20.dev): las primeras seis escenas ya se ven, con los proyectos en vivo; sigo con el resto |
 | [ESSIA](https://essia.ninidev20.dev) | Una familia de herramientas creativas open source que nace en esta comunidad | 🟢 [Web en vivo](https://essia.ninidev20.dev) |
-| [ESSIA Eidos](https://github.com/ninidev20/essia-eidos) | La primera herramienta de ESSIA: diseñas tu página de forma visual, sin saber programar, y te llevas el código | 🔨 En desarrollo: el código ya está abierto, la versión en línea viene en camino |
-| [Myria](https://github.com/ninidev20/myria) | Una plataforma abierta para crear, compartir y jugar mundos infinitos en el navegador | 🔬 Investigando y diseñando: todavía no se puede jugar |
+| [ESSIA Eidos](https://github.com/ninidev20/essia-eidos) | La primera herramienta de ESSIA: diseñas tu página de forma visual, sin saber programar, y te llevas el código en HTML o Svelte | 🟢 [Pruébalo en vivo](https://eidos.essia.ninidev20.dev): la v0 ya funciona en tu navegador; sigo con la colaboración por link |
+| [Myria](https://github.com/ninidev20/myria) | Una plataforma abierta para crear, compartir y jugar mundos infinitos en el navegador | 🟢 [Web en vivo](https://myria.ninidev20.dev): el juego todavía no se puede jugar, lo estoy diseñando |
 
 ## 🧰 Con qué construyo
 
