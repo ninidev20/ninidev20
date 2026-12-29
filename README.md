@@ -15,8 +15,8 @@
 </p>
 
 <p align="center">
-  <a href="https://ninidev20.dev/noctara/"><img src="https://img.shields.io/badge/Noctara-juega_la_demo-D865FB?style=flat-square" alt="Noctara: juega la demo"></a>
   <a href="https://ninidev20.dev/pumzaka/"><img src="https://img.shields.io/badge/Pumzaka-juega_gratis-D865FB?style=flat-square" alt="Pumzaka: juega gratis"></a>
+  <a href="https://ninidev20.dev/noctara/"><img src="https://img.shields.io/badge/Noctara-juega_la_demo-D865FB?style=flat-square" alt="Noctara: juega la demo"></a>
   <a href="https://ninidev20.dev/myria/"><img src="https://img.shields.io/badge/Myria-entra_a_un_mundo-D865FB?style=flat-square" alt="Myria: entra a un mundo"></a>
   <a href="https://ninidev20.dev/eidos/"><img src="https://img.shields.io/badge/Eidos-crea_tu_página-D865FB?style=flat-square" alt="Eidos: crea tu página"></a>
 </p>
@@ -45,40 +45,7 @@ Todo lo que hago en NiniDev20 sigue las mismas reglas:
 
 Se abren en el navegador, sin instalar nada.
 
-### Ya se pueden abrir
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://ninidev20.dev/noctara/"><img src="./juegos/noctara.webp" alt="Noctara en juego" width="100%"></a><br>
-<b><a href="https://ninidev20.dev/noctara/">Noctara</a></b> · Acción y hordas sin fin<br>
-Inventa tus hechizos, renace en otra raza y mira hasta qué ola llegas.<br>
-<sub>🟢 Demo gratis · <a href="https://github.com/ninidev20/noctara">Código</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://ninidev20.dev/pumzaka/"><img src="./juegos/pumzaka.webp" alt="Pumzaka en juego" width="100%"></a><br>
-<b><a href="https://ninidev20.dev/pumzaka/">Pumzaka</a></b> · Disparos contra bots<br>
-Diez modos: por equipos, zombis, carros, helicópteros y battle royale.<br>
-<sub>🟢 Gratis · <a href="https://github.com/ninidev20/pumzaka">Código</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://ninidev20.dev/myria/"><img src="./juegos/myria.webp" alt="Myria en juego" width="100%"></a><br>
-<b><a href="https://ninidev20.dev/myria/">Myria</a></b> · Mundos de bloques<br>
-Levanta tu casa, vence al guardián y juega con amigos por enlace.<br>
-<sub>🟢 Se juega; el desarrollo está en pausa · <a href="https://github.com/ninidev20/myria">Código</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://ninidev20.dev/aevora/"><img src="./juegos/aevora.webp" alt="Aevora en juego" width="100%"></a><br>
-<b><a href="https://ninidev20.dev/aevora/">Aevora</a></b> · Aventura acogedora<br>
-Un pueblo con un misterio en el molino.<br>
-<sub>🟡 Prototipo; el desarrollo está en pausa · <a href="https://github.com/ninidev20/aevora">Código</a></sub>
-</td>
-</tr>
-</table>
-
-### En camino
+### Lo más nuevo, en camino
 
 En 3D y pixel art. Todavía no están publicados, pero su código ya está a la vista.
 
@@ -105,6 +72,39 @@ Viste a tu personaje, decora tu casa y ayuda a los vecinos.<br>
 <sub>🛠️ Primera versión: una casa y cinco trabajos</sub>
 </td>
 <td width="50%"></td>
+</tr>
+</table>
+
+### Ya se pueden abrir
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ninidev20.dev/pumzaka/"><img src="./juegos/pumzaka.webp" alt="Pumzaka en juego" width="100%"></a><br>
+<b><a href="https://ninidev20.dev/pumzaka/">Pumzaka</a></b> · Disparos contra bots<br>
+Diez modos: por equipos, zombis, carros, helicópteros y battle royale.<br>
+<sub>🟢 Gratis · <a href="https://github.com/ninidev20/pumzaka">Código</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://ninidev20.dev/noctara/"><img src="./juegos/noctara.webp" alt="Noctara en juego" width="100%"></a><br>
+<b><a href="https://ninidev20.dev/noctara/">Noctara</a></b> · Acción y hordas sin fin<br>
+Inventa tus hechizos, renace en otra raza y mira hasta qué ola llegas.<br>
+<sub>🟢 Demo gratis · <a href="https://github.com/ninidev20/noctara">Código</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ninidev20.dev/aevora/"><img src="./juegos/aevora.webp" alt="Aevora en juego" width="100%"></a><br>
+<b><a href="https://ninidev20.dev/aevora/">Aevora</a></b> · Aventura acogedora<br>
+Un pueblo con un misterio en el molino.<br>
+<sub>🟡 Prototipo; el desarrollo está en pausa · <a href="https://github.com/ninidev20/aevora">Código</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://ninidev20.dev/myria/"><img src="./juegos/myria.webp" alt="Myria en juego" width="100%"></a><br>
+<b><a href="https://ninidev20.dev/myria/">Myria</a></b> · Mundos de bloques<br>
+Levanta tu casa, vence al guardián y juega con amigos por enlace.<br>
+<sub>🟢 Se juega; el desarrollo está en pausa · <a href="https://github.com/ninidev20/myria">Código</a></sub>
+</td>
 </tr>
 </table>
 
