@@ -41,9 +41,9 @@ Todo lo que hago en NiniDev20 sigue las mismas reglas:
 - 💾 **Tus archivos son tuyos**: guardas en tu PC lo que estás haciendo.
 - 📜 **Código abierto de verdad**: las apps van con AGPL-3.0-or-later y los paquetes npm con MPL-2.0.
 
-## 🎮 Juegos
+## 🎮 Recreo, mis juegos
 
-Se abren en el navegador, sin instalar nada.
+**[Vamos al recreo](https://ninidev20.dev/recreo/).** Se abren en el navegador, sin instalar nada.
 
 ### Lo más nuevo, en camino
 
