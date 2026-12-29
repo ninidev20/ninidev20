@@ -15,6 +15,7 @@
 </p>
 
 <p align="center">
+  <a href="https://ninidev20.dev/heliara/"><img src="https://img.shields.io/badge/Heliara-corre_ya-D865FB?style=flat-square" alt="Heliara: corre ya"></a>
   <a href="https://ninidev20.dev/pumzaka/"><img src="https://img.shields.io/badge/Pumzaka-juega_gratis-D865FB?style=flat-square" alt="Pumzaka: juega gratis"></a>
   <a href="https://ninidev20.dev/noctara/"><img src="https://img.shields.io/badge/Noctara-juega_la_demo-D865FB?style=flat-square" alt="Noctara: juega la demo"></a>
   <a href="https://ninidev20.dev/myria/"><img src="https://img.shields.io/badge/Myria-entra_a_un_mundo-D865FB?style=flat-square" alt="Myria: entra a un mundo"></a>
@@ -45,37 +46,37 @@ Todo lo que hago en NiniDev20 sigue las mismas reglas:
 
 **[Vamos al recreo](https://ninidev20.dev/recreo/).** Se abren en el navegador, sin instalar nada.
 
-### Lo más nuevo, en camino
+### Lo más nuevo
 
-En 3D y pixel art. Todavía no están publicados, pero su código ya está a la vista.
+En 3D y pixel art. Se juegan solo, con amigos o con gente al azar.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ninidev20/heliara"><img src="./juegos/heliara.webp" alt="Heliara en juego" width="100%"></a><br>
-<b><a href="https://github.com/ninidev20/heliara">Heliara</a></b> · Carreras con objetos<br>
+<a href="https://ninidev20.dev/heliara/"><img src="./juegos/heliara.webp" alt="Heliara en juego" width="100%"></a><br>
+<b><a href="https://ninidev20.dev/heliara/">Heliara</a></b> · Carreras con objetos<br>
 Derrape, turbo y piñatas que sueltan de todo.<br>
-<sub>🛠️ Primera versión: una pista y siete objetos</sub>
+<sub>🟡 Demo en pruebas · <a href="https://github.com/ninidev20/heliara">Código</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ninidev20/zadkira"><img src="./juegos/zadkira.webp" alt="Zadkira en juego" width="100%"></a><br>
-<b><a href="https://github.com/ninidev20/zadkira">Zadkira</a></b> · Zombis por oleadas<br>
+<a href="https://ninidev20.dev/zadkira/"><img src="./juegos/zadkira.webp" alt="Zadkira en juego" width="100%"></a><br>
+<b><a href="https://ninidev20.dev/zadkira/">Zadkira</a></b> · Zombis por oleadas<br>
 Defiende el farol del pueblo hasta que amanezca.<br>
-<sub>🛠️ Primera versión: dos mapas y tres clases</sub>
+<sub>🟡 Gratis, en pruebas · <a href="https://github.com/ninidev20/zadkira">Código</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ninidev20/villamona"><img src="./juegos/villamona.webp" alt="Villamona en juego" width="100%"></a><br>
-<b><a href="https://github.com/ninidev20/villamona">Villamona</a></b> · Casas y ropa junto al mar<br>
+<a href="https://ninidev20.dev/villamona/"><img src="./juegos/villamona.webp" alt="Villamona en juego" width="100%"></a><br>
+<b><a href="https://ninidev20.dev/villamona/">Villamona</a></b> · Casas y ropa junto al mar<br>
 Viste a tu personaje, decora tu casa y ayuda a los vecinos.<br>
-<sub>🛠️ Primera versión: una casa y cinco trabajos</sub>
+<sub>🟡 Gratis, en pruebas · <a href="https://github.com/ninidev20/villamona">Código</a></sub>
 </td>
 <td width="50%"></td>
 </tr>
 </table>
 
-### Ya se pueden abrir
+### Y también
 
 <table>
 <tr>
