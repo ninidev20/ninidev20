@@ -15,9 +15,11 @@
 </p>
 
 <p align="center">
-  <a href="https://essia.ninidev20.dev"><img src="https://img.shields.io/badge/ESSIA-en_vivo-D865FB?style=flat-square" alt="ESSIA en vivo"></a>
-  <a href="https://eidos.essia.ninidev20.dev"><img src="https://img.shields.io/badge/ESSIA_Eidos-pru%C3%A9balo-D865FB?style=flat-square" alt="ESSIA Eidos: pruébalo"></a>
-  <a href="https://myria.ninidev20.dev"><img src="https://img.shields.io/badge/Myria-en_vivo-D865FB?style=flat-square" alt="Myria en vivo"></a>
+  <a href="https://ninidev20.dev/heliara/"><img src="https://img.shields.io/badge/Heliara-corre_ya-D865FB?style=flat-square" alt="Heliara: corre ya"></a>
+  <a href="https://ninidev20.dev/pumzaka/"><img src="https://img.shields.io/badge/Pumzaka-juega_gratis-D865FB?style=flat-square" alt="Pumzaka: juega gratis"></a>
+  <a href="https://ninidev20.dev/noctara/"><img src="https://img.shields.io/badge/Noctara-juega_la_demo-D865FB?style=flat-square" alt="Noctara: juega la demo"></a>
+  <a href="https://ninidev20.dev/myria/"><img src="https://img.shields.io/badge/Myria-entra_a_un_mundo-D865FB?style=flat-square" alt="Myria: entra a un mundo"></a>
+  <a href="https://ninidev20.dev/eidos/"><img src="https://img.shields.io/badge/Eidos-crea_tu_página-D865FB?style=flat-square" alt="Eidos: crea tu página"></a>
 </p>
 
 ## 💜 Por qué existe esto
@@ -35,19 +37,87 @@ Creo que el software del futuro será abierto: el código es de todos y solo se 
 Todo lo que hago en NiniDev20 sigue las mismas reglas:
 
 - 🌐 **Corre en tu navegador**: nada que instalar.
-- 🔓 **Sin registro**: entras y ya lo estás usando.
+- 🔓 **Sin registro para empezar**: entras y ya lo estás usando. La cuenta es opcional, para guardar tu partida o comprar un juego.
 - 🤝 **Peer to peer**: para crear con otros te basta compartir un link.
 - 💾 **Tus archivos son tuyos**: guardas en tu PC lo que estás haciendo.
 - 📜 **Código abierto de verdad**: las apps van con AGPL-3.0-or-later y los paquetes npm con MPL-2.0.
 
-## 🚧 En qué estoy trabajando
+## 🎮 Recreo, mis juegos
 
-| Proyecto | Qué es | Estado |
+**[Vamos al recreo](https://ninidev20.dev/recreo/).** Se abren en el navegador, sin instalar nada.
+
+### Lo más nuevo
+
+En 3D y pixel art. Se juegan solo, con amigos o con gente al azar.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ninidev20.dev/heliara/"><img src="./juegos/heliara.webp" alt="Heliara en juego" width="100%"></a><br>
+<b><a href="https://ninidev20.dev/heliara/">Heliara</a></b> · Carreras con objetos<br>
+Derrape, turbo y piñatas que sueltan de todo.<br>
+<sub>🟡 Demo en pruebas · <a href="https://github.com/ninidev20/heliara">Código</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://ninidev20.dev/zadkira/"><img src="./juegos/zadkira.webp" alt="Zadkira en juego" width="100%"></a><br>
+<b><a href="https://ninidev20.dev/zadkira/">Zadkira</a></b> · Zombis por oleadas<br>
+Defiende el farol del pueblo hasta que amanezca.<br>
+<sub>🟡 Gratis, en pruebas · <a href="https://github.com/ninidev20/zadkira">Código</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ninidev20.dev/villamona/"><img src="./juegos/villamona.webp" alt="Villamona en juego" width="100%"></a><br>
+<b><a href="https://ninidev20.dev/villamona/">Villamona</a></b> · Casas y ropa junto al mar<br>
+Viste a tu personaje, decora tu casa y ayuda a los vecinos.<br>
+<sub>🟡 Gratis, en pruebas · <a href="https://github.com/ninidev20/villamona">Código</a></sub>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
+
+### Y también
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ninidev20.dev/pumzaka/"><img src="./juegos/pumzaka.webp" alt="Pumzaka en juego" width="100%"></a><br>
+<b><a href="https://ninidev20.dev/pumzaka/">Pumzaka</a></b> · Disparos contra bots<br>
+Diez modos: por equipos, zombis, carros, helicópteros y battle royale.<br>
+<sub>🟢 Gratis · <a href="https://github.com/ninidev20/pumzaka">Código</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://ninidev20.dev/noctara/"><img src="./juegos/noctara.webp" alt="Noctara en juego" width="100%"></a><br>
+<b><a href="https://ninidev20.dev/noctara/">Noctara</a></b> · Acción y hordas sin fin<br>
+Inventa tus hechizos, renace en otra raza y mira hasta qué ola llegas.<br>
+<sub>🟢 Demo gratis · <a href="https://github.com/ninidev20/noctara">Código</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ninidev20.dev/aevora/"><img src="./juegos/aevora.webp" alt="Aevora en juego" width="100%"></a><br>
+<b><a href="https://ninidev20.dev/aevora/">Aevora</a></b> · Aventura acogedora<br>
+Un pueblo con un misterio en el molino.<br>
+<sub>🟡 Prototipo; el desarrollo está en pausa · <a href="https://github.com/ninidev20/aevora">Código</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://ninidev20.dev/myria/"><img src="./juegos/myria.webp" alt="Myria en juego" width="100%"></a><br>
+<b><a href="https://ninidev20.dev/myria/">Myria</a></b> · Mundos de bloques<br>
+Levanta tu casa, vence al guardián y juega con amigos por enlace.<br>
+<sub>🟢 Se juega; el desarrollo está en pausa · <a href="https://github.com/ninidev20/myria">Código</a></sub>
+</td>
+</tr>
+</table>
+
+## 🎨 Herramientas
+
+| Proyecto | Qué es | Dónde |
 |---|---|---|
-| [ninidev20.dev](https://github.com/ninidev20/ninidev20.dev) | La casa de NiniDev20: una web que se cuenta con el scroll, con Nini despertando | 🟢 [En vivo](https://ninidev20.dev): las primeras seis escenas ya se ven, con los proyectos en vivo; sigo con el resto |
-| [ESSIA](https://essia.ninidev20.dev) | Una familia de herramientas creativas open source que nace en esta comunidad | 🟢 [Web en vivo](https://essia.ninidev20.dev) |
-| [ESSIA Eidos](https://github.com/ninidev20/essia-eidos) | La primera herramienta de ESSIA: diseñas tu página de forma visual, sin saber programar, y te llevas el código en HTML o Svelte | 🟢 [Pruébalo en vivo](https://eidos.essia.ninidev20.dev): la v0 ya funciona en tu navegador; sigo con la colaboración por link |
-| [Myria](https://github.com/ninidev20/myria) | Una plataforma abierta para crear, compartir y jugar mundos infinitos en el navegador | 🟢 [Web en vivo](https://myria.ninidev20.dev): el juego todavía no se puede jugar, lo estoy diseñando |
+| [ESSIA](https://ninidev20.dev/essia/) | Una familia de herramientas creativas abiertas | [Web](https://ninidev20.dev/essia/) |
+| [Eidos](https://ninidev20.dev/eidos/) | Diseñas tu página de forma visual y te llevas el código en HTML o Svelte | [Pruébalo](https://ninidev20.dev/eidos/) · [Código](https://github.com/ninidev20/essia-eidos) |
+| [Kinetra](https://ninidev20.dev/kinetra/) | Animas personajes 2D sin dibujar cada fotograma | [Pruébalo](https://ninidev20.dev/kinetra/) · [Código](https://github.com/ninidev20/essia-kinetra) |
+
+Todo vive en [ninidev20.dev](https://ninidev20.dev/), que también es [código abierto](https://github.com/ninidev20/ninidev20.dev).
 
 ## 🧰 Con qué construyo
 
